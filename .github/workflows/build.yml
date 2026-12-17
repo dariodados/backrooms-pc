@@ -1,0 +1,13 @@
+name: Compilar EXE
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y mingw-w64
+      - run: x86_64-w64-mingw32-gcc -O2 -std=gnu99 -static -mwindows -Isource source/pc.c -o Backrooms.exe -lopengl32 -lglu32 -lgdi32 -lwinmm -lm
+      - uses: actions/upload-artifact@v4
+        with:
+          name: backrooms-exe
+          path: Backrooms.exe
