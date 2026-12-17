@@ -1,0 +1,6 @@
+BACKROOMS PC
+1. Crea un repositorio NUEVO en github.com y subi el contenido de este ZIP.
+2. Verifica que exista .github/workflows/build.yml (si no, crealo y pega el contenido).
+3. Actions > Compilar EXE > Run workflow.
+4. Descarga "backrooms-exe", descomprimilo y abri Backrooms.exe.
+Controles: WASD moverse, mouse mirar, Shift correr, Esc salir.
